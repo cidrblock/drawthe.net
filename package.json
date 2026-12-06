@@ -55,7 +55,7 @@
     "@typescript-eslint/parser": "^8.18.1",
     "ajv": "^8.20.0",
     "bootstrap": "^5.3.8",
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "font-awesome": "^4.7.0",
     "monaco-editor": "^0.52.2",
     "monaco-yaml": "^5.5.1",
